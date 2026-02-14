@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Premium Moments Gallery V2</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,300&amp;family=Pinyon+Script&amp;family=Inter:wght@300;400&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --primary: #be123c;
+            --gold: #d4af37;
+            --dark-midnight: #0a0505;
+            --deep-red: #1a080a;
+        }
+        body {
+            background: radial-gradient(circle at top, var(--deep-red) 0%, var(--dark-midnight) 100%);
+            min-height: 100vh;
+        }
+        .premium-masonry {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            padding: 1rem;
+        }
+        .masonry-item:nth-child(even) {
+            margin-top: 2rem;
+        }
+        .photo-frame {
+            position: relative;
+            background: linear-gradient(45deg, var(--gold), var(--primary));
+            padding: 1px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+        }
+        .photo-frame::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05);
+            pointer-events: none;
+            border-radius: inherit;
+        }
+        .inner-glow {
+            box-shadow: inset 0 0 25px rgba(190, 18, 60, 0.2);
+        }
+        .script-gold {
+            font-family: 'Pinyon Script', cursive;
+            color: var(--gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+        .pill-button {
+            border: 1px solid rgba(190, 18, 60, 0.5);
+            box-shadow: 0 0 15px rgba(190, 18, 60, 0.2);
+            transition: all 0.3s ease;
+        }
+        .pill-button:active {
+            box-shadow: 0 0 25px rgba(190, 18, 60, 0.5);
+            transform: scale(0.98);
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#be123c",
+                        gold: "#d4af37",
+                        midnight: "#0a0505",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                        script: ["Pinyon Script", "cursive"],
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-slate-200 font-sans selection:bg-primary/30 overflow-x-hidden">
+<div class="particle top-[10%] left-[5%] text-gold/30"><span class="material-symbols-outlined text-sm">auto_awesome</span></div>
+<div class="particle top-[25%] right-[10%] text-primary/40"><span class="material-symbols-outlined text-lg">favorite</span></div>
+<div class="particle top-[60%] left-[12%] text-primary/30"><span class="material-symbols-outlined text-sm">favorite</span></div>
+<div class="particle top-[85%] right-[15%] text-gold/30"><span class="material-symbols-outlined text-md">auto_awesome</span></div>
+<div class="h-14 w-full bg-midnight/40 backdrop-blur-xl sticky top-0 z-50 flex items-center px-6 justify-between border-b border-white/5">
+<a class="flex items-center gap-1 text-primary/80" href="#">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+<span class="text-xs tracking-widest uppercase font-light">Back</span>
+</a>
+<h1 class="font-display italic text-base tracking-[0.2em] text-gold/90 uppercase">Our Gallery</h1>
+<div class="w-10"></div>
+</div>
+<main class="relative z-10 min-h-screen px-4 py-12">
+<header class="text-center mb-16 max-w-sm mx-auto">
+<h2 class="font-display font-light text-3xl md:text-4xl leading-snug mb-4 text-white/90">
+            Every Moment with You is a <span class="script-gold text-5xl block mt-2">Treasure</span>
+</h2>
+<div class="w-8 h-[1px] bg-gradient-to-r from-transparent via-gold/40 to-transparent mx-auto mb-6"></div>
+</header>
+<div class="premium-masonry">
+<div class="masonry-item">
+<div class="photo-frame rounded-[3rem] rounded-tr-[1rem] rounded-bl-[1rem] overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Romantic moment" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk3kc3Jq_esi6U4XFv702tjAogFW-QvOogZDFicnpuMflfruz9SbW7c5BUtJyhnUTzuOWsC2OuvP0aTfluXDZd5tGyhxDj6AP0KNv51-HPkUUOsfJplYbLfTiEMF3nxAKC6Cwe4KXFZFbst3dk_1b_rEObKKHxiLXJMAiHeHYw1EVVZfbkBVRkx9EA-iA0cs9pMy-aOikPjmRwx7ZBzGZ39dn8EEsom1zsJ-0zozlYi5B-raHI3TnVJTxfMXSmsd9TQ521W7ekNGs"/>
+</div>
+</div>
+</div>
+<div class="masonry-item">
+<div class="photo-frame rounded-[1.5rem] rounded-tl-[4rem] overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Eiffel Tower" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmDd_nXOspTYuYDkTZ3AEedmC6G37isDr73vTGAg5DSxlW4JvBGJ8teCuSnXq8yoRJFC8LrMUvq4mJw3e9f0-h2RgTdItXAyPaQUYAcnwst5oEeWVe4IIOyllgHrkfEE-kAL-RSZh5O63_4C0pi2vMwOK_haU-Z9IiaV0OXGFN95Zh6qt1FpAECeVyh9uLDT7xiuLw-YpN8BfpWL9ss8flJ1qy5DbYkJ4qHiRvwK2EClMGjSDX4pqg5jo8E_37oBXevzDPaU4BSj4"/>
+</div>
+</div>
+</div>
+<div class="masonry-item">
+<div class="photo-frame rounded-tr-[4rem] rounded-bl-[4rem] overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Holding hands" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrCyd5yMx1wvf_78ADHbuc1bI-g-dg0AuzZijnuGEYHayxBYZODUdEZbqpsYGvCkO7XXEc3eD3NFqPcTBmZG3XrKj5SUYWu8p_6HyaYaSHLsNT36RDjh7rb0CSKT1OjclaqrwKSuAd8Ph9MqEHEuV1877j0GmaBIbFlE2dIIKkwcEwZnqaotZBb1czRVlb5OJ7r7p5lM5NMvubfxGa4JR-YCUmncBE7K3qIrpBQwdSLk_-qNXFoKfUOZ-H4LOKLIpeh4mNW7C23lQ"/>
+</div>
+</div>
+</div>
+<div class="masonry-item">
+<div class="photo-frame rounded-2xl overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Coffee date" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMRM3s807Oo9Du3xDVCto8Y3wae4ELNZgCZOvkZFVYAzIP0yQ9yAWzxvdQ3SabAmZdTk4AfbryuvevyAM4gHA84MIJtJ8fURxPkwJxAbQ16y8xB3z7NbUMfUCae1aY6xQN41iN432_affUi1GOibce57jxaoTw54L-efT0TNBy6jhclyR55hiBsq7ITu0nkEi4GF83J-LUV3I3uvXu68zMpDp-IB3KERUZB2mOHPq5T_xcfNnBqmBWJTWag9fSihM-nCP0eIVM4ZI"/>
+</div>
+</div>
+</div>
+<div class="masonry-item">
+<div class="photo-frame rounded-tl-[3rem] rounded-br-[3rem] overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Laughter" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjF1cP8FTqEVQifJaihluEZsltp7aLqcvs3Jx9ux2sS5MfXoXAwDOtoFLXeWn8uyFYVNAnIlipxb8p1o8QF_tY114weckKahXAAPjZz_t_V1QcwjL481WmXXfsNDRydqlp2RkTB_ALBuwPVVHeZy9Qa_uFr3Y179m5SZE07-hxMTmP5MOsHTn_KNuBEj6erTJ-0ydpaRQLhqTbPKcLREKXdoCst1n51igboIXGXYxXHjl71oUspWk0p1lzSeNELo9nb7HjtOr_I3A"/>
+</div>
+</div>
+</div>
+<div class="masonry-item">
+<div class="photo-frame rounded-[2rem] rounded-tr-none overflow-hidden">
+<div class="relative inner-glow">
+<img alt="Dinner date" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmttfeG_ylx9cDel4amd2P2YwJ2GLvj_5pEfnaVHfKwyixmuKrrZ4iwy3l2i6ySS0rgHmA_4awABioHvHobjbowECiQr_1h29Ae106CQr3idoca1jV_GY1yTnKPOxjkvg1TfNo4_fM0nga6NBmxR-BryPCmBQWVdVPDw2zxBJABgz3aQMquEUeiPRXTbDd3oQoZfAJk4Xo1sxGHG3n2qvvgpP8Ma1nxw_mGXkdkgwwCxb163aslruT6JHNjrYxjz8rvs_FW86zNvs"/>
+</div>
+</div>
+</div>
+</div>
+<footer class="mt-20 text-center pb-28">
+<button class="pill-button group relative inline-flex items-center gap-3 px-8 py-4 rounded-full bg-transparent text-white/90 overflow-hidden">
+<div class="absolute inset-0 bg-primary/5 group-active:bg-primary/10 transition-colors"></div>
+<span class="material-symbols-outlined text-lg text-primary">add_circle</span>
+<span class="text-sm font-light tracking-[0.15em] uppercase">Add More Memories</span>
+</button>
+<div class="mt-12 space-y-2">
+<p class="text-[10px] text-slate-500 tracking-[0.3em] uppercase">
+                Forever &amp; Always
+            </p>
+<p class="text-[9px] text-slate-600 tracking-widest uppercase">
+                © 2024 Built with love for Barsha
+            </p>
+</div>
+</footer>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 h-20 bg-midnight/80 backdrop-blur-2xl border-t border-white/5 flex items-center justify-around px-6 pb-6 z-50">
+<a class="flex flex-col items-center gap-1.5 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[22px] font-light">home</span>
+<span class="text-[9px] font-medium tracking-tighter uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[22px] font-light">auto_stories</span>
+<span class="text-[9px] font-medium tracking-tighter uppercase">Story</span>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-gold" href="#">
+<span class="material-symbols-outlined text-[22px] font-light fill-1">photo_library</span>
+<span class="text-[9px] font-medium tracking-tighter uppercase">Gallery</span>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[22px] font-light">favorite</span>
+<span class="text-[9px] font-medium tracking-tighter uppercase">Love</span>
+</a>
+</nav>
+<div class="pointer-events-none fixed inset-0 z-[100] opacity-[0.02] mix-blend-overlay" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDi9BrUsMucruDmHDiNa3bh--V1I3uVE0KEhHqPCTnFzaAIupRQtfLUzQ107EULWB8HC0dQA_glE0AmWtERiHwOT3D_wwK3-RtpykhzjT0koSQhcxb6hKAjpgY5qq-7E57qgJdsc32hWzU9XTsRjJcdQZZpIs5E5PAiHuXvptCfB2eA3kkAkQaO4-48k5jG2iyqhcUhtyOe4xg7RCTrJG61yBvHEhVlpqr3dQC2TbZjp5TMZ9wYfm_RIerkQsISSNqZKBihFhcRuD8');"></div>
+
+</body></html>
